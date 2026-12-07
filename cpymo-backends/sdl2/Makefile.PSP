@@ -1,0 +1,81 @@
+.PHONY: build clean
+
+BUILD_DIR := $(shell mkdir -p build.PSP)build.PSP
+BUILD_DIR_BACKEND := $(shell mkdir -p build.PSP/backend)build.PSP/backend
+
+INC := $(wildcard *.h) $(wildcard ../include/*.h) $(wildcard ../../cpymo/*.h)
+
+SRC_CPYMO := $(wildcard ../../cpymo/*.c)
+SRC_BACKEND := $(wildcard *.c) 
+OBJS_CPYMO := $(patsubst %.c, $(BUILD_DIR)/%.o, $(notdir $(SRC_CPYMO)))
+OBJS_BACKEND := $(patsubst %.c, $(BUILD_DIR_BACKEND)/%.o, $(notdir $(SRC_BACKEND)))
+
+CFLAGS := \
+	-G0 -G0 -Wall -O3 \
+	-I$(PSPDEV)/psp/include -DDISABLE_MOVIE \
+	-I$(PSPDEV)/psp/sdk/include \
+	-I./build.FFmpeg.PSP/include \
+	-DCPYMO_BACKLOG_MAX_RECORDS=24 \
+	-DSDL2_AUDIO_DEFAULT_FREQ=44100 \
+	-DSDL2_AUDIO_DEFAULT_FORMAT_SDL=AUDIO_S16 \
+	-DSDL2_AUDIO_DEFAULT_FORMAT_CPYMO=cpymo_backend_audio_s16 \
+	-DSDL2_AUDIO_DEFAULT_SAMPLES=4096 \
+	-DDISABLE_STB_IMAGE -DDISABLE_MOUSE \
+	-DNDEBUG -D__PSP__ \
+	-DSCREEN_WIDTH=480 -DSCREEN_HEIGHT=272 \
+	-DUSE_GAME_SELECTOR \
+	-DGAME_SELECTOR_FONTSIZE=28 \
+	-DGAME_SELECTOR_EMPTY_MSG_FONTSIZE="(GAME_SELECTOR_FONTSIZE * 2.0f)" \
+	-DGAME_SELECTOR_COUNT_PER_SCREEN=3 \
+	-DGAME_SELECTOR_DIR="\"./\"" \
+	-DFRAMEBUFFER_PIXELFORMAT=SDL_PIXELFORMAT_BGR565 \
+	-D_PSP_FW_VERSION=150 \
+	-DENABLE_SDL2_IMAGE \
+	-DENABLE_SCREEN_FORCE_CENTERED -DDISABLE_MASKTRANS
+
+LDFLAGS := \
+	-Wl,-zmax-page-size=128 \
+	-L. -L$(PSPDEV)/psp/lib -L$(PSPDEV)/psp/sdk/lib \
+	-L./build.FFmpeg.PSP/lib \
+	-Xlinker "-(" \
+	-lSDL2_image -lxmp -lSDL2 -lSDL2main -lGL -lSDL2_ttf \
+	-lGLU -lglut -lz -lpspvfpu -lpsphprm -lpspsdk -lpspctrl -lfreetype\
+	-lpspumd -lpsprtc -lpng -ljpeg \
+	-lavcodec -lavformat -lswresample -lavutil \
+	-lpsppower -lpspgum -lpspgu -lpspaudiolib \
+	-lpspaudio -lpsphttp -lpspssl -lpspwlan \
+	-lpspnet_adhocmatching -lpspnet_adhoc \
+	-lpspnet_adhocctl -lm -lpspvram -lbz2 -Xlinker "-)" \
+	-lpspdebug -lpspdisplay -lpspge -lpspctrl -lpspnet -lpspnet_apctl
+
+CC := psp-gcc
+
+define compile
+	@echo "$(notdir $1)"
+	@$(CC) -c -Wl,-q $1 -o $2 $(CFLAGS)
+endef
+
+build: EBOOT.PBP
+
+clean:
+	@rm -rf EBOOT.PBP $(BUILD_DIR)
+
+$(BUILD_DIR_BACKEND)/%.o: %.c $(INC)
+	$(call compile,$<,$@)
+
+$(BUILD_DIR)/%.o: ../../cpymo/%.c $(INC)
+	$(call compile,$<,$@)
+
+$(BUILD_DIR)/cpymo.elf: $(OBJS_BACKEND) $(OBJS_CPYMO)
+	@echo "Linking..."
+	@$(CC) $^ $(LDFLAGS) -o $@
+	@psp-fixup-imports $@
+	@psp-strip $@
+
+$(BUILD_DIR)/PARAM.SFO: 
+	@mksfoex -d MEMSIZE=1 'CPyMO' $@
+
+EBOOT.PBP: $(BUILD_DIR)/cpymo.elf $(BUILD_DIR)/PARAM.SFO
+	@pack-pbp $@ $(BUILD_DIR)/PARAM.SFO ./psp-icon0.png \
+		NULL NULL ./psp-pic1.png ./psp-snd0.at3 $(BUILD_DIR)/cpymo.elf NULL
+

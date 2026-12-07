@@ -1,86 +1,101 @@
-# CPyMO for Nintendo DS
+# CPyMO NDS：引擎源码与游戏适配
 
-**CPyMO 的 Nintendo DS 平台移植与适配源码。**
+本仓库整理游戏移植时使用的 **CPyMO for NDS 1.4.0** 源码，并记录 Shana 的 NDS 游戏移植与数据适配工作。
 
-本项目基于 [Strrationalism/CPyMO](https://github.com/Strrationalism/CPyMO)，公开面向 Nintendo DS 的引擎适配工作，方便开发者阅读、维护，并继续改进 PyMO 格式视觉小说在 NDS 上的运行体验。
+**NDS 引擎与后端由千岚之夏（Blueteemo）维护。Shana 的署名对应游戏移植、脚本与资源适配。** 代码中的原作者和版权声明继续保留。
 
-这是社区维护的 NDS 移植分支。CPyMO 通用引擎来自上游项目，NDS 平台适配与后续修改在本仓库维护。
+## 引擎来源
 
-## 项目范围
-
-本仓库面向引擎开发与维护，主要涉及：
-
-- NDS 平台的程序启动、运行循环与设备接口适配。
-- 小屏幕显示、中文文字排版和用户输入的适配。
-- 游戏资源的读取，以及与 NDS 数据预处理流程的衔接。
-- 音频、存档等平台相关功能的适配与问题修复。
-
-具体功能与兼容范围，以当前提交中的源码实现及对应版本说明为准。
-
-## 上游项目
-
-| 项目 | 说明 |
+| 项目 | 来源与说明 |
 | --- | --- |
-| [CPyMO](https://github.com/Strrationalism/CPyMO) | 使用 C 实现的 PyMO 游戏引擎，本项目的上游基础。 |
-| [PyMO](https://github.com/pymo/pymo) | 原版 PyMO 项目与游戏格式的来源。 |
+| NDS 引擎及后端 | [Blueteemo/CPyMO](https://github.com/Blueteemo/CPyMO)，维护者：千岚之夏（Blueteemo）。 |
+| 对应发行版本 | [CPyMO for NDS 1.4.0 / nds-v1.4.0](https://github.com/Blueteemo/CPyMO/releases/tag/nds-v1.4.0)。 |
+| CPyMO 通用引擎 | [Strrationalism/CPyMO](https://github.com/Strrationalism/CPyMO)，Seng Jik 及贡献者。 |
+| 原版 PyMO | [pymo/pymo](https://github.com/pymo/pymo)，chen_xin_ming 及贡献者。 |
 
-感谢上游作者和贡献者提供引擎基础。沿用的代码保留原有版权声明；本项目的 NDS 适配署名不替代上游作者署名。
+对应发行提交：`807783af7ef78dca1fb1af1b0d1d1f7546d43725`。
 
-## 运行说明
+引擎源码来自上游完整 Sources 发行包，保留其源文件、构建材料、子模块内容与第三方许可。项目首页为本仓库的来源及游戏适配说明；上游首页另存为 `UPSTREAM-README.md`。详细来源与校验信息见 `SOURCE-ORIGIN.json`。
 
-1. 准备能够启动 NDS 自制程序的运行环境。
-2. 使用与 NDS 版本对应的引擎程序和已转换的游戏数据包。
-3. 按该版本的说明复制文件，并通过启动器或烧录卡菜单运行 `.nds` 程序。
+## 源码位置
 
-已配套使用的数据包通常将游戏放在 `/pymo/games/` 下，每个游戏使用独立子目录。游戏子目录内应能直接找到 `gameconfig.txt`。若数据包包含 `nds-cache`，请保留其内容。
+| 路径 | 内容 |
+| --- | --- |
+| `cpymo/` | CPyMO 通用引擎核心。 |
+| `cpymo-backends/nds/source/` | NDS 平台主程序与 ARM9 后端。 |
+| `cpymo-backends/nds/arm7/` | NDS ARM7 服务源码。 |
+| `cpymo-backends/nds/build.py` | NDS 构建入口。 |
+| `cpymo-backends/nds/README.md` | 上游 NDS 运行与构建说明。 |
+| `cpymo-backends/nds/CREDITS.md` | NDS 作者及第三方许可说明。 |
+| `cpymo-tool/nds-converter/` | 上游独立桌面转换助手。 |
+| `stb/`、`endianness.h/` | 此源码包随附的依赖源码。 |
 
-请优先遵循具体引擎版本附带的目录与操作说明。桌面版、原版安卓 PyMO、S60 版和 3DS 版的数据与后端能力，不代表在 NDS 上能够直接原样使用。
+## 游戏适配作品
 
-## 兼容性与限制
+| 作品 | 目标版本 |
+| --- | --- |
+| Ever17 | NDS CPyMO 游戏数据适配。 |
+| 寒蝉鸣泣之时·出题篇 | NDS CPyMO 游戏数据适配。 |
+| 寒蝉鸣泣之时·解题篇 | NDS CPyMO 游戏数据适配。 |
 
-NDS 每块屏幕的分辨率为 256×192。显示尺寸、内存、存储读取速度和音频处理能力，都会影响游戏数据的转换方式与运行效果。
+游戏适配工作涉及脚本转换、素材处理、界面排版、音视频处理和兼容问题修复。具体修改与验证情况以各游戏版本的说明为准，不代表所有 PyMO 游戏均已完成兼容验证。
 
-- 背景、立绘与对话框需要按 NDS 版本的要求处理，避免尺寸和坐标不一致。
-- 原始游戏脚本或其他引擎的项目，需要另行转换为本分支能读取的格式。
-- 复杂转场、视频和音频格式的支持，以 NDS 后端实现为准。
-- 游戏能否正常运行，还取决于脚本转换、素材完整性和数据包版本。
+每部作品使用独立 Release，配套分卷和安装说明放在同一版本下。游戏数据包与引擎源码分别维护；公开附件以具备相应分发授权的内容为限。
 
-欢迎提交兼容性反馈。个别游戏的运行结果不代表全部 PyMO 游戏均已完成兼容验证。
+## 构建 NDS 引擎
 
-## 开发与贡献
+以下入口来自对应版本的上游构建说明。本次源码整理完成了来源与文件完整性核对，未重新编译 ROM 或进行新一轮实机测试。
 
-欢迎通过 Issues 反馈问题，通过 Pull Requests 提交改进。
+需要 Python 3.10+ 与匹配的 devkitPro NDS 工具链。上游记录的环境为 devkitARM r68 / GCC 16.1、Calico 1.2.0、libnds 2.0.2、libfat-nds 2.1.0-4、Maxmod 2.1.0、ndstool 2.3.1。具体要求请同时阅读 [NDS 后端文档](cpymo-backends/nds/README.md)。
 
-请围绕 NDS 适配说明修改目的、受影响功能，以及验证方式。修改涉及通用引擎核心时，请说明它与上游实现的关系，方便后续同步。
+在源码根目录执行：
 
-构建时，请保留源码中的构建文件和依赖声明，并按本分支实际提供的入口构建。上游其他平台的构建命令不能直接视为 NDS 构建命令。发布预编译程序时，应同时提供与该程序对应的源码及必要构建说明。
+```sh
+export DEVKITPRO=/opt/devkitpro
+python3 cpymo-backends/nds/build.py
+```
+
+Windows PowerShell 示例：
+
+```powershell
+$env:DEVKITPRO = 'C:/devkitPro'
+py -3 cpymo-backends/nds/build.py
+```
+
+输出为 `cpymo-backends/nds/engine.nds`，构建记录保存在该后端的 `build-records/` 中。
+
+此整理包已包含 NDS 构建使用的 `stb` 和 `endianness.h` 内容。直接解压该包时，不需要在无 Git 历史的目录中执行子模块初始化；从上游 Git 仓库克隆时，按上游文档初始化相应子模块。
+
+## 运行与安装
+
+使用与游戏数据相匹配的 NDS 引擎程序和已转换的数据。通过能够启动 NDS 自制程序的环境运行 `cpymo-nds.nds`。
+
+游戏通常放在 `/pymo/games/` 下，每部使用独立目录，目录内应直接包含 `gameconfig.txt`。数据包带有 `nds-cache` 时需完整保留。
+
+复制文件时保留已有烧录卡内核和用户存档。不同游戏分别使用各自的目录；具体按对应版本的安装说明操作。
 
 ## 问题反馈
 
-为便于定位，请在 Issue 中提供：
+欢迎通过 Issues 反馈游戏适配问题。请提供引擎版本、游戏数据版本、设备及启动环境、复现步骤、报错或截图。尽量使用最小测试脚本或自制素材说明问题。
 
-- 引擎版本、发布标签或提交编号。
-- 使用的主机、烧录卡或其他启动环境。
-- 问题出现的位置、操作步骤和预期结果。
-- 报错文字、日志，以及必要的截图。
-- 是否使用与该版本匹配的 NDS 游戏数据。
-
-请尽量提供能够复现问题的最小脚本或自制测试素材。
+涉及上游引擎的问题，请保留所用提交编号，便于对照上游实现定位。
 
 ## 署名
 
 | 分工 | 署名 |
 | --- | --- |
-| CPyMO 上游引擎 | Strrationalism / 弦语蝶梦及原项目贡献者 |
-| Nintendo DS 平台移植与适配 | Shana |
-| 测试与问题反馈 | 黑漆漆的炸弹魔 |
+| NDS 引擎与后端 | 千岚之夏（Blueteemo）及相应贡献者 |
+| CPyMO 通用引擎 | Seng Jik / Strrationalism 及贡献者 |
+| 原版 PyMO | chen_xin_ming 及贡献者 |
+| 本仓库游戏移植与脚本、资源适配 | Shana |
+| 游戏测试与问题反馈 | 黑漆漆的炸弹魔 |
 
 ## 许可证
 
-本项目沿用 CPyMO 上游的 **GNU Affero General Public License v3.0（AGPL-3.0）**。完整条款见 [LICENSE](LICENSE)，来源与署名说明见 [NOTICE.md](NOTICE.md)。原有文件头中的版权与许可声明继续保留。
+CPyMO 引擎及 NDS 后端沿用上游 **AGPL-3.0-or-later**；完整条款见 [LICENSE](LICENSE)，来源说明见 [NOTICE.md](NOTICE.md)。请保留源文件头中的原有许可与版权信息。
 
-AGPL-3.0 允许在遵守条款的前提下使用、修改和分发软件，包括商业使用。分发修改版源码或可执行程序时，需要按协议保留相关声明，并提供对应源码。若修改版通过网络提供交互服务，还需遵守协议中相应的源码提供要求。以上为简要说明，具体权利与义务以许可证全文为准。
+上游独立桌面转换助手采用 MIT，见其目录内的 `LICENSE-MIT.txt`。字体、解码器及其他第三方组件保留各自许可证；根目录协议不替代这些组件的授权。
 
-第三方库、字体和其他独立组件保留各自的许可证与版权声明。引擎代码的许可证不授予原作游戏剧情、图片、音乐或语音等内容的使用与分发权。
+分发修改后的引擎或可执行程序时，应按相应许可证保留声明并提供对应源码。AGPL 还规定了通过网络向用户提供修改版交互服务时的相关源码提供要求。具体权利义务以许可证全文为准。
 
-本软件按许可证规定提供，不附带适销性、特定用途适用性等担保。
+引擎代码的许可不授予原作游戏剧情、图片、音乐、语音或商标的使用与分发权。

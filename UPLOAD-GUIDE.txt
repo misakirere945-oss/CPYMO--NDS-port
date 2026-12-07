@@ -1,0 +1,19 @@
+CPyMO NDS 源码上传说明
+
+1. 解压 cpymo-nds-source-for-github.zip。
+2. 打开里面的 CPyMO-NDS-Source 文件夹。这里直接包含 README.md、LICENSE、NOTICE.md、cpymo、cpymo-backends、cpymo-tool 等。
+3. 回到 GitHub Desktop，选中 CPYMO--NDS-port，点击 Show in Explorer。
+4. 把 CPyMO-NDS-Source 里面的全部内容复制到仓库最外层。用本包新的 README.md、NOTICE.md 替换此前上传的说明。保留目录结构和原有许可证。
+5. 回到 GitHub Desktop，Summary 填“添加CPyMO NDS 1.4.0上游源码并更正来源署名”，点击 Commit to main，再点击 Push origin。
+6. 网页代码列表中能看到 cpymo/、cpymo-backends/ 和 cpymo-tool/ 等目录，即可浏览源码。不要仅把整个源码 ZIP 当普通代码文件上传。
+
+来源说明：
+NDS 引擎与后端由千岚之夏（Blueteemo）维护，CPyMO 通用引擎来自 Seng Jik / Strrationalism 及贡献者。
+Shana 的署名对应游戏移植、脚本和资源适配；测试与反馈为黑漆漆的炸弹魔。此前说明把 Shana 写成 NDS 引擎适配作者，现已更正。
+本源码包保留原有作者和许可证，新增本仓库首页、来源核对及上传说明。它不包含 Ever17 或寒蝉的原作游戏素材，也未冒充新编写的引擎。
+
+游戏文件发布：
+可执行 .nds 程序、具备分发授权的游戏附件、补丁和压缩包放到仓库 Releases。
+Ever17、寒蝉出题篇、寒蝉解题篇分别创建 Release，同一部的所有分卷放在同一个 Release。
+推荐版本命名示例：ever17-nds-v1.0.0、higurashi-question-nds-v1.0.0、higurashi-kai-nds-v1.0.0。
+使用前请核对各自实际版本，原样转发引擎时保留上游 nds-v1.4.0 版本说明和来源。

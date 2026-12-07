@@ -1,0 +1,15 @@
+{
+  "source_repository": "https://github.com/Blueteemo/CPyMO",
+  "tag": "nds-v1.4.0",
+  "commit": "807783af7ef78dca1fb1af1b0d1d1f7546d43725",
+  "upstream_source_url": "https://github.com/Blueteemo/CPyMO/releases/download/nds-v1.4.0/CPyMO-for-NDS-1.4.0-Sources.zip",
+  "upstream_source_zip_bytes": 26058165,
+  "upstream_source_zip_sha256": "c0f9fae0a0887b05b98e714a35e5f21f497851bd24684d7a19e785400cf801cb",
+  "official_source_sha256_matched": true,
+  "engine_code_modified_for_this_handoff": false,
+  "nds_engine_author": "千岚之夏 (Blueteemo)",
+  "game_port_attribution": "Shana",
+  "game_testing_attribution": "黑漆漆的炸弹魔",
+  "new_device_test_performed": false,
+  "new_engine_build_performed": false
+}
