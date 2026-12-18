@@ -6,31 +6,31 @@
 
 ## 下载选择
 
-- **首次安装：下载 complete-part01 至 complete-part08，8 个分包全部需要。** 已整合采用过的维护补丁和 v0.3.35，不需要依次叠装旧补丁。
+- **首次安装：下载 complete.zip.001 至 complete.zip.008，8 个分卷全部需要。** 已整合采用过的维护补丁和 v0.3.35，不需要依次叠装旧补丁。
 - 已完整安装 v0.3.34：可以只下载 `mahoyo-nds-three-fixes-v0.3.35.zip` 更新最后三项修复。
 - 开发者：`mahoyo-nds-v0.3.35-source.zip` 是完整专用引擎、构建输入、第三方许可和转换 / 修复配方。它不包含 SDK 或原作素材。
 - 单独本体与预览图供维护使用。新玩家下载完整包即可，其中已经包含配套本体和预览图。
 
-### 完整游戏分包
+### 完整总包分卷
 
-**每个都是独立标准 ZIP。全部分别解压到同一个目录，合并文件夹；不要拼接这些 ZIP，也不要只解压 part01。**
+**这是同一个完整 ZIP 总包的8个分卷。全部放在同一个文件夹，用7-Zip或WinRAR只解压 `.zip.001`，软件会自动读取后续分卷；不要分别解压后续分卷。**
 
-| 分包 | 大小 |
+| 分卷 | 大小 |
 | --- | --- |
-| `mahoyo-nds-v0.3.35-complete-part01.zip` | 415.06 MB |
-| `mahoyo-nds-v0.3.35-complete-part02.zip` | 418.63 MB |
-| `mahoyo-nds-v0.3.35-complete-part03.zip` | 412.90 MB |
-| `mahoyo-nds-v0.3.35-complete-part04.zip` | 418.79 MB |
-| `mahoyo-nds-v0.3.35-complete-part05.zip` | 410.07 MB |
-| `mahoyo-nds-v0.3.35-complete-part06.zip` | 409.77 MB |
-| `mahoyo-nds-v0.3.35-complete-part07.zip` | 412.48 MB |
-| `mahoyo-nds-v0.3.35-complete-part08.zip` | 266.59 MB |
+| `mahoyo-nds-v0.3.35-complete.zip.001` | 419.43 MB |
+| `mahoyo-nds-v0.3.35-complete.zip.002` | 419.43 MB |
+| `mahoyo-nds-v0.3.35-complete.zip.003` | 419.43 MB |
+| `mahoyo-nds-v0.3.35-complete.zip.004` | 419.43 MB |
+| `mahoyo-nds-v0.3.35-complete.zip.005` | 419.43 MB |
+| `mahoyo-nds-v0.3.35-complete.zip.006` | 419.43 MB |
+| `mahoyo-nds-v0.3.35-complete.zip.007` | 419.43 MB |
+| `mahoyo-nds-v0.3.35-complete.zip.008` | 228.51 MB |
 
-完整游戏分包合计 **3.16 GB**，解压约 **4.46 GB**，建议至少预留 6 GB 空闲空间。
+完整总包分卷合计 **3.16 GB**，解压约 **4.46 GB**，建议至少预留 6 GB 空闲空间。
 
 ## 安装
 
-1. 下载齐并解压 8 个完整分包。
+1. 下载齐8个分卷，放到同一个文件夹；用7-Zip或WinRAR只解压 `.zip.001`，软件会自动读取后续分卷。
 2. 把 `cpymo-mahoyo-fixed.nds`、`pymo`、`_nds` 合并复制到 SD / TF 卡根目录。
 3. 保留已有 TWiLight Menu++ 或烧录卡内核。随包 `_nds` 只含魔夜桌面预览图。
 4. 在兼容 NDS 自制程序的环境中启动 `cpymo-mahoyo-fixed.nds`，直接进入魔夜。
@@ -57,7 +57,7 @@ v0.3.35 统一鉴赏菜单字形与字号；恢复结尾树林的原作背景动
 
 ## 核验与源码
 
-本轮完整包核对 7,745 份剧本、11,138 段被引用动画、贴图 / 音频 / 鉴赏引用及正文大小字形，未发现缺项；全部最终 ZIP 通过 CRC 校验。没有把这些主机检查当作新一轮逐句实机通关。
+本轮完整包核对 7,745 份剧本、11,138 段被引用动画、贴图 / 音频 / 鉴赏引用及正文大小字形，未发现缺项；衔接后的完整 ZIP 内全部文件通过 CRC 校验。没有把这些主机检查当作新一轮逐句实机通关。
 
 专用本体对应源码此前已从干净目录重新编译，生成 ROM 与正式本体 SHA-256 完全一致：
 

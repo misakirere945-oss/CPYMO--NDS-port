@@ -15,62 +15,59 @@
     "version": "0.3.35",
     "date": "2026-12-19",
     "complete_game": true,
-    "standalone_zip_parts": true,
+    "standalone_zip_parts": false,
     "parts": [
       {
-        "name": "mahoyo-nds-v0.3.35-complete-part01.zip",
-        "bytes": 415064474,
-        "sha256": "545f4ab360ddecfae8b5088989289247c5515319ec7264b07947bfa18ffaba22",
-        "files": 14991
+        "name": "mahoyo-nds-v0.3.35-complete.zip.001",
+        "bytes": 419430400,
+        "sha256": "67eedea51edfe9345726f5ad43eb26e25f0c7446e305734a02ff5204f0d7d4b7"
       },
       {
-        "name": "mahoyo-nds-v0.3.35-complete-part02.zip",
-        "bytes": 418627257,
-        "sha256": "d7d84ce4dc01910cade512a603ef96d921551643c7e032c2f9f4f1d10ccaffc2",
-        "files": 1321
+        "name": "mahoyo-nds-v0.3.35-complete.zip.002",
+        "bytes": 419430400,
+        "sha256": "484905ef83b5d1e4d73f1385ba5accb79737da04f7135a512f73b06b25b0c3dc"
       },
       {
-        "name": "mahoyo-nds-v0.3.35-complete-part03.zip",
-        "bytes": 412900640,
-        "sha256": "7e58c9979100a505d8011646efc272427ff16a5fbcfad44a65defa6df0459266",
-        "files": 5526
+        "name": "mahoyo-nds-v0.3.35-complete.zip.003",
+        "bytes": 419430400,
+        "sha256": "3c1ac72159d9a5c1ab877033ae3d1eac3bd04172a5c02125eff9ba402230a551"
       },
       {
-        "name": "mahoyo-nds-v0.3.35-complete-part04.zip",
-        "bytes": 418794306,
-        "sha256": "797f5affc7f178273b69c82fb4ae7b1e700b14c447aa403ba9b6c9186f2981ee",
-        "files": 5396
+        "name": "mahoyo-nds-v0.3.35-complete.zip.004",
+        "bytes": 419430400,
+        "sha256": "5e7eb0c4d484e6965d38573351c8c7814a58f96035ce88e3caef86ce9b7869fc"
       },
       {
-        "name": "mahoyo-nds-v0.3.35-complete-part05.zip",
-        "bytes": 410070328,
-        "sha256": "37d0f51f46034c18c67f4fc68388f1dfdfa15ddf010e48fbcde3bf33c4912371",
-        "files": 6306
+        "name": "mahoyo-nds-v0.3.35-complete.zip.005",
+        "bytes": 419430400,
+        "sha256": "71bd4abe48d28f4180511bf63698376ddceace81c93e44ff28926503b9a5f9bf"
       },
       {
-        "name": "mahoyo-nds-v0.3.35-complete-part06.zip",
-        "bytes": 409765979,
-        "sha256": "33cb224f37c5348cef291ea413a9a33540b947af1d33dd55bda61a16b3353c0d",
-        "files": 5357
+        "name": "mahoyo-nds-v0.3.35-complete.zip.006",
+        "bytes": 419430400,
+        "sha256": "0cf1dfeb9856da4b28a644a359af91f936a1c809d2cd8cfeaa357af19c68c5b4"
       },
       {
-        "name": "mahoyo-nds-v0.3.35-complete-part07.zip",
-        "bytes": 412484021,
-        "sha256": "fa7bb5fb631af6a6a3db7067ca95100ad3374a188d296a35a4b7dcedd1788d73",
-        "files": 3988
+        "name": "mahoyo-nds-v0.3.35-complete.zip.007",
+        "bytes": 419430400,
+        "sha256": "f6eb26abb0d0876d61053084c00c72c1bbb746f8021035b7439e7b7d9c083a19"
       },
       {
-        "name": "mahoyo-nds-v0.3.35-complete-part08.zip",
-        "bytes": 266592859,
-        "sha256": "1a1de69b88479fb7e25ac38ac41697264eb1df3db2d6d033ba6c032c63763a62",
-        "files": 10448
+        "name": "mahoyo-nds-v0.3.35-complete.zip.008",
+        "bytes": 228514044,
+        "sha256": "f46fa307985eef1bfe2f33679b46f3505af89fb23b68ce1239cfd1c17a983541"
       }
     ],
     "game_files": 53310,
-    "installed_bytes": 4457656863,
+    "installed_bytes": 4457656187,
     "save_files_included": false,
     "full_hardware_playthrough_this_session": false,
-    "rom_sha256": "6b51ff7d32cdadd7e2df383a312346fbfa8b8cf2b117bdb4f4b58d8e1ed62902"
+    "rom_sha256": "6b51ff7d32cdadd7e2df383a312346fbfa8b8cf2b117bdb4f4b58d8e1ed62902",
+    "archive_name": "mahoyo-nds-v0.3.35-complete.zip",
+    "format": "single ZIP archive split into .zip.001 volumes",
+    "extract_first": "mahoyo-nds-v0.3.35-complete.zip.001",
+    "all_volume_crcs_passed": true,
+    "game_resource_files_reencoded": 0
   },
   "script_targets_resolve": true,
   "asset_and_layer_references_resolve": true,
@@ -79,8 +76,10 @@
   "referenced_animation_streams_checked": 11138,
   "referenced_paths_checked": 29120,
   "animation_headers_and_declared_frame_counts_match": true,
-  "all_final_zip_crcs_passed": true,
   "save_files_included": false,
   "all_resources_retained_without_new_transcoding": true,
-  "hardware_playthrough_this_session": false
+  "hardware_playthrough_this_session": false,
+  "reassembled_zip_crc_passed": true,
+  "archive_members_verified": 53333,
+  "game_resource_files_reencoded": 0
 }

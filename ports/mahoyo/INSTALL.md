@@ -2,31 +2,26 @@
 
 ## 首次安装
 
-1. 打开 [v0.3.35 发布页](https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/mahoyo-v0.3.35)。
-2. 下载全部 `mahoyo-nds-v0.3.35-complete-partXX.zip` 分包，准确数量见发布页。每个都是独立标准 ZIP，不能只下载或解压 part01。
-3. 将所有分包分别解压到同一个目录，遇到文件夹选择合并。不要将这些 ZIP 拼接为一个文件，也不要把它们当作 .z01 分卷。
-4. 把解压出的 `cpymo-mahoyo-fixed.nds`、`pymo` 和 `_nds` 合并复制到 SD / TF 卡根目录。
-5. 保留卡上已有的 TWiLight Menu++ 或烧录卡内核。随包 `_nds` 只含魔夜预览图片，不是完整启动系统。
-6. 从兼容自制程序的启动环境运行 `cpymo-mahoyo-fixed.nds`。它会直接进入魔夜，不再显示游戏列表。
+1. 在[发布页](https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/mahoyo-v0.3.35)下载 `mahoyo-nds-v0.3.35-complete.zip.001` 到 `.008`，8个分卷必须全部下载。
+2. 将8个分卷放到同一个文件夹，保持原文件名。
+3. 用支持分卷的7-Zip或WinRAR只打开并解压 `.zip.001`；解压软件会自动读取后续分卷。不需要分别解压后续卷，也不需要手工合并。
+4. 将解压出的 `cpymo-mahoyo-fixed.nds`、`pymo`、`_nds` 合并复制到SD / TF卡根目录。
+5. 保留已有TWiLight Menu++或烧录卡内核，随包 `_nds` 只含魔夜预览图。启动配套 `cpymo-mahoyo-fixed.nds` 即可直接进入魔夜。
 
-建议至少预留 6 GB 空闲空间。普通 NDS / DS Lite 需要兼容烧录卡；DSi 系列可使用兼容的 TWiLight Menu++。SD 卡格式及内核要求以相应启动环境为准。
+完整总包分卷合计约3.16 GB，解压约4.46 GB，建议至少预留6 GB空闲空间。已整合所需维护内容和v0.3.35，无须叠装历次补丁。
 
-完整整合包已经包含 v0.3.35 及所需维护内容，不需要依次叠装旧补丁。请使用配套专用本体，不能换成仓库根目录通用 CPyMO 的编译产物。
+普通NDS / DS Lite需要兼容烧录卡；DSi系列可使用兼容的TWiLight Menu++。请使用配套魔夜专用本体，不能换成通用CPyMO。
 
 ## 更新与存档
 
-更新前备份并保留 `pymo/games/mahoyo_nds_full/save/`。完整包不含个人存档、个人设置或全解锁记录，首次运行会自动创建。
+更新前备份并保留 `pymo/games/mahoyo_nds_full/save/`。包内不含个人存档、设置或全解锁记录，首次运行自动创建。
 
-`nds-cache` 是运行必需的游戏资源，不是可以随意清空的临时目录。
+`nds-cache` 是必需游戏资源，不要删除。单独的 `mahoyo-nds-three-fixes-v0.3.35.zip` 只供已经完整安装v0.3.34的玩家更新，它不是完整游戏。
 
-单独的 `mahoyo-nds-three-fixes-v0.3.35.zip` 只供已经完整安装 v0.3.34 的玩家更新最后三项修复；它不是完整游戏。
+## 图标与封面
 
-## 桌面图标与预览
+启动器名为 `cpymo-mahoyo-fixed.nds`，预览图按此名称匹配。若更名，预览图也需对应更名；TWiLight Menu++中需启用自定义封面显示。
 
-本体文件名为 `cpymo-mahoyo-fixed.nds`，预览图按此名称匹配。如果更名，预览图片也必须相应更名。需要在 TWiLight Menu++ 中启用自定义游戏封面显示；其他主题或启动器的预览方式可能不同。
+下载校验见 `SHA256SUMS-MAHOYO-v0.3.35.txt`，完整成员清单见 `mahoyo-nds-v0.3.35-manifest.json`。提示缺卷或CRC错误时先补齐或重新下载对应分卷。
 
-## 文件完整性
-
-发布页附 `SHA256SUMS-MAHOYO-v0.3.35.txt` 及完整文件清单。下载体积或 SHA-256 不一致时，先重新下载相应分包。解压提示 CRC 错误时不要跳过该文件继续安装。
-
-源码、构建说明与来源见 [魔夜分区首页](README.md)。
+源码、构建与来源见[魔夜分区首页](README.md)。
