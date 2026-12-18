@@ -1,0 +1,86 @@
+{
+  "version": "0.3.35",
+  "date": "2026-12-19",
+  "source_verification": {
+    "repository_commit": "e73824db688c236c5b4e1d2602434e3ea10cde39",
+    "port_files_verified": 46,
+    "browsable_nds_sources": 20,
+    "browsable_core_sources": 8,
+    "converter_recipes": 10,
+    "full_source_archive_files": 1136,
+    "source_mirrors_match_archive": true,
+    "source_archive_bytes": 8357878
+  },
+  "complete_package": {
+    "version": "0.3.35",
+    "date": "2026-12-19",
+    "complete_game": true,
+    "standalone_zip_parts": true,
+    "parts": [
+      {
+        "name": "mahoyo-nds-v0.3.35-complete-part01.zip",
+        "bytes": 415064474,
+        "sha256": "545f4ab360ddecfae8b5088989289247c5515319ec7264b07947bfa18ffaba22",
+        "files": 14991
+      },
+      {
+        "name": "mahoyo-nds-v0.3.35-complete-part02.zip",
+        "bytes": 418627257,
+        "sha256": "d7d84ce4dc01910cade512a603ef96d921551643c7e032c2f9f4f1d10ccaffc2",
+        "files": 1321
+      },
+      {
+        "name": "mahoyo-nds-v0.3.35-complete-part03.zip",
+        "bytes": 412900640,
+        "sha256": "7e58c9979100a505d8011646efc272427ff16a5fbcfad44a65defa6df0459266",
+        "files": 5526
+      },
+      {
+        "name": "mahoyo-nds-v0.3.35-complete-part04.zip",
+        "bytes": 418794306,
+        "sha256": "797f5affc7f178273b69c82fb4ae7b1e700b14c447aa403ba9b6c9186f2981ee",
+        "files": 5396
+      },
+      {
+        "name": "mahoyo-nds-v0.3.35-complete-part05.zip",
+        "bytes": 410070328,
+        "sha256": "37d0f51f46034c18c67f4fc68388f1dfdfa15ddf010e48fbcde3bf33c4912371",
+        "files": 6306
+      },
+      {
+        "name": "mahoyo-nds-v0.3.35-complete-part06.zip",
+        "bytes": 409765979,
+        "sha256": "33cb224f37c5348cef291ea413a9a33540b947af1d33dd55bda61a16b3353c0d",
+        "files": 5357
+      },
+      {
+        "name": "mahoyo-nds-v0.3.35-complete-part07.zip",
+        "bytes": 412484021,
+        "sha256": "fa7bb5fb631af6a6a3db7067ca95100ad3374a188d296a35a4b7dcedd1788d73",
+        "files": 3988
+      },
+      {
+        "name": "mahoyo-nds-v0.3.35-complete-part08.zip",
+        "bytes": 266592859,
+        "sha256": "1a1de69b88479fb7e25ac38ac41697264eb1df3db2d6d033ba6c032c63763a62",
+        "files": 10448
+      }
+    ],
+    "game_files": 53310,
+    "installed_bytes": 4457656863,
+    "save_files_included": false,
+    "full_hardware_playthrough_this_session": false,
+    "rom_sha256": "6b51ff7d32cdadd7e2df383a312346fbfa8b8cf2b117bdb4f4b58d8e1ed62902"
+  },
+  "script_targets_resolve": true,
+  "asset_and_layer_references_resolve": true,
+  "small_and_large_fonts_cover_dialogue": true,
+  "scripts_checked": 7745,
+  "referenced_animation_streams_checked": 11138,
+  "referenced_paths_checked": 29120,
+  "animation_headers_and_declared_frame_counts_match": true,
+  "all_final_zip_crcs_passed": true,
+  "save_files_included": false,
+  "all_resources_retained_without_new_transcoding": true,
+  "hardware_playthrough_this_session": false
+}

@@ -1,0 +1,74 @@
+# 魔法使之夜 NDS 专用移植版 v0.3.35
+
+**WITCH ON THE HOLY NIGHT / Mahoyo**
+
+上屏呈现场景与演出，下屏阅读正文。本版整理为可直接安装的完整整合包，并公开专用本体对应源码、转换工具与构建说明。
+
+## 下载选择
+
+- **首次安装：下载 complete-part01 至 complete-part08，8 个分包全部需要。** 已整合采用过的维护补丁和 v0.3.35，不需要依次叠装旧补丁。
+- 已完整安装 v0.3.34：可以只下载 `mahoyo-nds-three-fixes-v0.3.35.zip` 更新最后三项修复。
+- 开发者：`mahoyo-nds-v0.3.35-source.zip` 是完整专用引擎、构建输入、第三方许可和转换 / 修复配方。它不包含 SDK 或原作素材。
+- 单独本体与预览图供维护使用。新玩家下载完整包即可，其中已经包含配套本体和预览图。
+
+### 完整游戏分包
+
+**每个都是独立标准 ZIP。全部分别解压到同一个目录，合并文件夹；不要拼接这些 ZIP，也不要只解压 part01。**
+
+| 分包 | 大小 |
+| --- | --- |
+| `mahoyo-nds-v0.3.35-complete-part01.zip` | 415.06 MB |
+| `mahoyo-nds-v0.3.35-complete-part02.zip` | 418.63 MB |
+| `mahoyo-nds-v0.3.35-complete-part03.zip` | 412.90 MB |
+| `mahoyo-nds-v0.3.35-complete-part04.zip` | 418.79 MB |
+| `mahoyo-nds-v0.3.35-complete-part05.zip` | 410.07 MB |
+| `mahoyo-nds-v0.3.35-complete-part06.zip` | 409.77 MB |
+| `mahoyo-nds-v0.3.35-complete-part07.zip` | 412.48 MB |
+| `mahoyo-nds-v0.3.35-complete-part08.zip` | 266.59 MB |
+
+完整游戏分包合计 **3.16 GB**，解压约 **4.46 GB**，建议至少预留 6 GB 空闲空间。
+
+## 安装
+
+1. 下载齐并解压 8 个完整分包。
+2. 把 `cpymo-mahoyo-fixed.nds`、`pymo`、`_nds` 合并复制到 SD / TF 卡根目录。
+3. 保留已有 TWiLight Menu++ 或烧录卡内核。随包 `_nds` 只含魔夜桌面预览图。
+4. 在兼容 NDS 自制程序的环境中启动 `cpymo-mahoyo-fixed.nds`，直接进入魔夜。
+
+普通 NDS / DS Lite 需要兼容烧录卡；DSi 系列可使用兼容的 TWiLight Menu++。**请使用本发布配套的魔夜专用本体。**
+
+包内没有个人存档、个人设置或全解锁记录；首次运行自动创建。更新请备份并保留 `pymo/games/mahoyo_nds_full/save/`，不要删除运行必需的 `nds-cache`。
+
+## 双屏与功能
+
+- 固定双屏阅读；正文与场景分开显示。
+- 原作风格标题、章节结束菜单、书架、游戏内菜单、设置和图形存读档。
+- 书架按进度解锁，点选已解锁书目后直接阅读。
+- CG / 背景与音乐鉴赏、可保存设置、存档缩略图及文字预览、对话历史。
+- 蓝色触摸波纹与菜单操作音。
+- OP / ED 固定署名段下屏同步；滚动字幕不重复显示。
+- 人物桌面图标和 TWiLight Menu++ 预览图。
+
+场景内容以 256×144 嵌入 256×192 画布；复杂演出采用离线合成与分段帧率配置，以掌机运行体验为目标，不宣称 PC 原版画质与帧率。
+
+## 最后维护修复
+
+v0.3.35 统一鉴赏菜单字形与字号；恢复结尾树林的原作背景动作、缩放、插值和淡出；保留原作放大眼睛闪现，修正对应透明度过渡。两段动画保留原有时间戳、时长、循环和转场。本维护版继续沿用 v0.3.34 的专用本体与存档格式。
+
+## 核验与源码
+
+本轮完整包核对 7,745 份剧本、11,138 段被引用动画、贴图 / 音频 / 鉴赏引用及正文大小字形，未发现缺项；全部最终 ZIP 通过 CRC 校验。没有把这些主机检查当作新一轮逐句实机通关。
+
+专用本体对应源码此前已从干净目录重新编译，生成 ROM 与正式本体 SHA-256 完全一致：
+
+`6b51ff7d32cdadd7e2df383a312346fbfa8b8cf2b117bdb4f4b58d8e1ed62902`
+
+[魔夜分区、在线源码与构建说明](https://github.com/misakirere945-oss/CPYMO--NDS-port/tree/main/ports/mahoyo) · `SHA256SUMS-MAHOYO-v0.3.35.txt` · `mahoyo-nds-v0.3.35-manifest.json`
+
+## 署名与来源
+
+原作：TYPE-MOON。游戏移植与专用适配：Shanaᴱᵛᵉʳ¹⁷（游戏内署名 Shana）。测试与问题反馈、特别感谢：黑漆漆的炸弹魔。
+
+**直接上游：[NDS CPyMO（千岚之夏／Blueteemo）](https://github.com/Blueteemo/CPyMO)**。CPyMO：Seng Jik / Strrationalism 及贡献者；PyMO：chen_xin_ming 及贡献者。保留汉化与第三方原有署名。
+
+引擎及派生改动沿用 AGPL-3.0-or-later；其他组件保留各自许可，见源码包与 LICENSES。游戏内容与代码许可范围分别处理。

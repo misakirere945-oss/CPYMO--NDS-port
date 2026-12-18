@@ -1,0 +1,14 @@
+6b51ff7d32cdadd7e2df383a312346fbfa8b8cf2b117bdb4f4b58d8e1ed62902  cpymo-mahoyo-fixed.nds
+f91ddee162d0f32eb7ef84e0c12bdae7cea7529b25286d3a3b9b9d24d7dfa1f8  mahoyo-nds-preview-only-v0.3.35.zip
+14017b4da0671e9bdd96b6ba86d91502cf59f2cfff937c2303d4e34559465596  mahoyo-nds-three-fixes-v0.3.35.zip
+545f4ab360ddecfae8b5088989289247c5515319ec7264b07947bfa18ffaba22  mahoyo-nds-v0.3.35-complete-part01.zip
+d7d84ce4dc01910cade512a603ef96d921551643c7e032c2f9f4f1d10ccaffc2  mahoyo-nds-v0.3.35-complete-part02.zip
+7e58c9979100a505d8011646efc272427ff16a5fbcfad44a65defa6df0459266  mahoyo-nds-v0.3.35-complete-part03.zip
+797f5affc7f178273b69c82fb4ae7b1e700b14c447aa403ba9b6c9186f2981ee  mahoyo-nds-v0.3.35-complete-part04.zip
+37d0f51f46034c18c67f4fc68388f1dfdfa15ddf010e48fbcde3bf33c4912371  mahoyo-nds-v0.3.35-complete-part05.zip
+33cb224f37c5348cef291ea413a9a33540b947af1d33dd55bda61a16b3353c0d  mahoyo-nds-v0.3.35-complete-part06.zip
+fa7bb5fb631af6a6a3db7067ca95100ad3374a188d296a35a4b7dcedd1788d73  mahoyo-nds-v0.3.35-complete-part07.zip
+1a1de69b88479fb7e25ac38ac41697264eb1df3db2d6d033ba6c032c63763a62  mahoyo-nds-v0.3.35-complete-part08.zip
+f33391868fbf9b52870877fb4b82cc7fc04b257e362546adc32f5b441fb9724f  mahoyo-nds-v0.3.35-manifest.json
+0fd8ff46856ab1bd929b821ba6f8d5314d208cc6d0b1e833a54bd266be0608f6  mahoyo-nds-v0.3.35-release.md
+9a7b72ad75f8e00c1d617ba7b837faa6d530e6ea49633fdad80592e82c5f7358  mahoyo-nds-v0.3.35-source.zip
