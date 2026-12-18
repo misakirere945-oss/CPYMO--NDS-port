@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-18",
+  "test": "fresh source export, native NDS build",
+  "runtime_version": "1.4.0-mahoyo.25-gallery-ed",
+  "game_data_version": "0.3.35",
+  "command": "python cpymo-backends/nds/build.py",
+  "arm9_objects_rebuilt": 61,
+  "arm7_service_rebuilt": true,
+  "source_modified_by_build": false,
+  "rom_bytes": 1019904,
+  "rom_sha256": "6b51ff7d32cdadd7e2df383a312346fbfa8b8cf2b117bdb4f4b58d8e1ed62902",
+  "identical_to_shipped_rom": true,
+  "new_hardware_playthrough": false
+}

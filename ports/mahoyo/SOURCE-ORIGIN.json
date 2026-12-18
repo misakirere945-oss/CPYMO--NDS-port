@@ -1,0 +1,36 @@
+{
+  "version": "0.3.35",
+  "runtime_source_baseline": "0.3.34",
+  "last_patch_changes_runtime": false,
+  "runtime_sha256": "6b51ff7d32cdadd7e2df383a312346fbfa8b8cf2b117bdb4f4b58d8e1ed62902",
+  "engine_source_files": 748,
+  "recipe_files": 380,
+  "source_export_excludes": [
+    "build products",
+    "SDK and emulator binaries",
+    "commercial original scripts and plugins",
+    "game data",
+    "user saves"
+  ],
+  "direct_upstream": "https://github.com/Blueteemo/CPyMO",
+  "upstream_release": "nds-v1.4.0",
+  "source_roots": [
+    "mahoyo_nds/tools",
+    "mahoyo-review",
+    "bookfix-v0318",
+    "quality-v0319",
+    "quality-v0320",
+    "music-v0321",
+    "mahoyo-v0334",
+    "mahoyo-v0335",
+    "mahoyo-promo-v3",
+    "bookfix-v0318/source/mahoyo-review/visual-audit",
+    "mahoyo-review/native-source/conversion-tools",
+    "bookfix-v0318/source/mahoyo_nds/tools"
+  ],
+  "upstream_commit": "807783af7ef78dca1fb1af1b0d1d1f7546d43725",
+  "game_port_author": "Shanaᴱᵛᵉʳ¹⁷",
+  "test_feedback": "黑漆漆的炸弹魔",
+  "original_work": "TYPE-MOON",
+  "runtime_version": "1.4.0-mahoyo.25-gallery-ed"
+}
