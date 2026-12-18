@@ -4,6 +4,10 @@
 
 **NDS 引擎与后端由千岚之夏（Blueteemo）维护。Shana 的署名对应游戏移植、脚本与资源适配。** 代码中的原作者和版权声明继续保留。
 
+> 新增：[魔法使之夜 NDS 专用分区](ports/mahoyo/) · [v0.3.35 发布页](https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/mahoyo-v0.3.35)
+>
+> 魔夜专用源码在独立分区维护，仓库根目录继续保留原有上游基线。后续通用标准见 [Nietono](https://github.com/misakirere945-oss/Nietono)。
+
 ## 引擎来源
 
 | 项目 | 来源与说明 |
@@ -34,6 +38,7 @@
 
 | 作品 | 目标版本 |
 | --- | --- |
+| [魔法使之夜 / WITCH ON THE HOLY NIGHT](ports/mahoyo/) | 魔夜专用 NDS 移植版 v0.3.35；源码、构建与下载见独立分区。 |
 | Ever17 | NDS CPyMO 游戏数据适配。 |
 | 寒蝉鸣泣之时·出题篇 | NDS CPyMO 游戏数据适配。 |
 | 寒蝉鸣泣之时·解题篇 | NDS CPyMO 游戏数据适配。 |
