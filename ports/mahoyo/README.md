@@ -10,7 +10,9 @@
 
 [进入魔夜 v0.3.35 发布页](https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/mahoyo-v0.3.35)
 
-完整游戏分卷、专用本体、对应源码、最新补丁与 TWiLight Menu++ 预览图放在同一个 Release。完整包合并了已采用的维护补丁，安装步骤及准确分卷数以发布页为准。
+发布页仅保留 **8 卷完整总包和专用源码包**。游戏玩家下载 `complete.zip.001` 至 `.008` 全部8卷，放在同一文件夹，用7-Zip或WinRAR只解压 `.001`，软件会自动读取后续卷。
+
+总包已包含配套本体、最终修复内容和 TWiLight Menu++ 预览图，无须单独下载补丁。源码包仅供开发者使用。详细步骤见[安装说明](INSTALL.md)，校验值见[SHA-256 校验表](SHA256SUMS-MAHOYO-v0.3.35.txt)。
 
 ## 双屏与功能
 

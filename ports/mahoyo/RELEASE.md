@@ -7,9 +7,8 @@
 ## 下载选择
 
 - **首次安装：下载 complete.zip.001 至 complete.zip.008，8 个分卷全部需要。** 已整合采用过的维护补丁和 v0.3.35，不需要依次叠装旧补丁。
-- 已完整安装 v0.3.34：可以只下载 `mahoyo-nds-three-fixes-v0.3.35.zip` 更新最后三项修复。
 - 开发者：`mahoyo-nds-v0.3.35-source.zip` 是完整专用引擎、构建输入、第三方许可和转换 / 修复配方。它不包含 SDK 或原作素材。
-- 单独本体与预览图供维护使用。新玩家下载完整包即可，其中已经包含配套本体和预览图。
+- 本页仅保留 **8 卷完整总包和专用源码包**。游戏玩家只需下载8卷总包；配套本体、最终修复内容与预览图均已整合，无须另外下载。
 
 ### 完整总包分卷
 
@@ -63,7 +62,7 @@ v0.3.35 统一鉴赏菜单字形与字号；恢复结尾树林的原作背景动
 
 `6b51ff7d32cdadd7e2df383a312346fbfa8b8cf2b117bdb4f4b58d8e1ed62902`
 
-[魔夜分区、在线源码与构建说明](https://github.com/misakirere945-oss/CPYMO--NDS-port/tree/main/ports/mahoyo) · `SHA256SUMS-MAHOYO-v0.3.35.txt` · `mahoyo-nds-v0.3.35-manifest.json`
+[魔夜分区、在线源码与构建说明](https://github.com/misakirere945-oss/CPYMO--NDS-port/tree/main/ports/mahoyo) · [总包分卷与源码 SHA-256 校验表](https://github.com/misakirere945-oss/CPYMO--NDS-port/blob/main/ports/mahoyo/SHA256SUMS-MAHOYO-v0.3.35.txt)
 
 ## 署名与来源
 

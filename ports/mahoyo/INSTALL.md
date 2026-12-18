@@ -16,12 +16,12 @@
 
 更新前备份并保留 `pymo/games/mahoyo_nds_full/save/`。包内不含个人存档、设置或全解锁记录，首次运行自动创建。
 
-`nds-cache` 是必需游戏资源，不要删除。单独的 `mahoyo-nds-three-fixes-v0.3.35.zip` 只供已经完整安装v0.3.34的玩家更新，它不是完整游戏。
+`nds-cache` 是必需游戏资源，不要删除。发布页仅保留8卷总包与专用源码包；本体、最终修复内容和预览图均在总包内，无须另外下载。源码包仅供开发者使用。
 
 ## 图标与封面
 
 启动器名为 `cpymo-mahoyo-fixed.nds`，预览图按此名称匹配。若更名，预览图也需对应更名；TWiLight Menu++中需启用自定义封面显示。
 
-下载校验见 `SHA256SUMS-MAHOYO-v0.3.35.txt`，完整成员清单见 `mahoyo-nds-v0.3.35-manifest.json`。提示缺卷或CRC错误时先补齐或重新下载对应分卷。
+下载校验见仓库内的[SHA-256 校验表](SHA256SUMS-MAHOYO-v0.3.35.txt)。提示缺卷或CRC错误时先补齐或重新下载对应分卷。
 
 源码、构建与来源见[魔夜分区首页](README.md)。
