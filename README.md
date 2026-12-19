@@ -39,9 +39,9 @@
 | 作品 | 目标版本 |
 | --- | --- |
 | [魔法使之夜 / WITCH ON THE HOLY NIGHT](ports/mahoyo/) | 魔夜专用 NDS 移植版 v0.3.35；源码、构建与下载见独立分区。 |
-| Ever17 | NDS CPyMO 游戏数据适配。 |
-| 寒蝉鸣泣之时·出题篇 | NDS CPyMO 游戏数据适配。 |
-| 寒蝉鸣泣之时·解题篇 | NDS CPyMO 游戏数据适配。 |
+| [Ever17](https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/ever17-nds-v1.0.0) | NDS CPyMO 游戏数据适配。 |
+| [寒蝉鸣泣之时·出题篇](https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/higurashi-both-arcs-nds-v1.0.0) | NDS CPyMO 游戏数据适配。 |
+| [寒蝉鸣泣之时·解题篇](https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/higurashi-both-arcs-nds-v1.0.0) | NDS CPyMO 游戏数据适配。 |
 
 游戏适配工作涉及脚本转换、素材处理、界面排版、音视频处理和兼容问题修复。具体修改与验证情况以各游戏版本的说明为准，不代表所有 PyMO 游戏均已完成兼容验证。
 
