@@ -4,6 +4,8 @@ Nintendo DS 移植版 v0.1.6　·　原作 KID　·　移植 Shanaᴱᵛᵉʳ¹�
 
 本作使用 [Nietono 原生引擎](https://github.com/misakirere945-oss/Nietono)。上屏显示场景和人物，下屏显示对白、选项及菜单。读取存档时，下屏选位置，上屏看预览。
 
+[**下载完整包 ZIP · 1.83 GiB**](https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/download/remember11-nds-v0.1.6/Remember11-NDS-v0.1.6.zip)　[发布说明和 SHA-256](https://github.com/misakirere945-oss/CPYMO--NDS-port/releases/tag/remember11-nds-v0.1.6)
+
 ## 在掌机上运行
 
 1. 如果卡里已有同名游戏，先备份 `nietono/remember11/` 下的存档。已有其他版本的 `Nietono.nds` 也请先备份。
